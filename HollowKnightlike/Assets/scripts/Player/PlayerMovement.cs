@@ -170,8 +170,12 @@ public class PlayerMovement : MonoBehaviour
             // Ground Jump or Coyote Jump
             if (isGrounded || (coyoteTimeEnabled && coyoteTimer > 0))
             {
+                
                 Jump();
-                Animator.SetTrigger("Jump");
+                if (jumpForce > 0)
+                {
+                    Animator.SetTrigger("Jump");
+                }
             }
             // Wall Jump
             else if (wallJumpEnabled && (touchingWallLeft || touchingWallRight))

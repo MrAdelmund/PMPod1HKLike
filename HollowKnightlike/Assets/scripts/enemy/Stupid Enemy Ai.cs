@@ -4,8 +4,8 @@ using UnityEngine;
 public class StupidEnemyAi : MonoBehaviour 
 {
     [Header("Everything the enemy Bounces off of needs the Wall tag")]
-       
-    
+
+    public Animator animator;
     public float direction = 1;
    public Rigidbody2D rb;
         public float speed;
@@ -43,6 +43,7 @@ public class StupidEnemyAi : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        
         stop = gameObject.GetComponent<Enemy>().stunned;
         if (!stop)
         { 
@@ -79,7 +80,7 @@ public class StupidEnemyAi : MonoBehaviour
             }
 
         }
-        
+        animator.SetFloat("Facing", direction);
 
     }
     }

@@ -4671,10 +4671,6 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 868357730}
-    - target: {fileID: 4894219370668429001, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
-      propertyPath: SceneNumber
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
