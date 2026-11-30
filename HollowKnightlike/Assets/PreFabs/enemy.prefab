@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 8947537873656933404}
   - component: {fileID: 2631598652363555590}
   - component: {fileID: 1001176970021708938}
+  - component: {fileID: 1872010213536369548}
   m_Layer: 9
   m_Name: enemy
   m_TagString: enemy
@@ -86,7 +87,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
+  m_Sprite: {fileID: -171604203084625782, guid: b102becb983942f44b008a847dec388f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -130,17 +131,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.000059366226}
+  m_Offset: {x: 0.0044903755, y: 0.03445077}
   m_SpriteTilingProperty:
-    border: {x: 0.25, y: 0.25, z: 0.25, w: 0.25}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 2.4, y: 2.2}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1.0103059}
+  m_Size: {x: 2.2169027, y: 1.7425075}
   m_EdgeRadius: 0
 --- !u!114 &3685442765265780910
 MonoBehaviour:
@@ -155,6 +156,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   health: 3
+  invulnrable: 0
+  stunned: 0
+  StunDuration: 0.5
 --- !u!50 &8947537873656933404
 Rigidbody2D:
   serializedVersion: 5
@@ -194,6 +198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44802ee5069f3364f9e7b8ac3976ad03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StupidEnemyAi
+  animator: {fileID: 0}
   direction: -1
   rb: {fileID: 8947537873656933404}
   speed: 10
@@ -237,15 +242,37 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0007376671, y: 0.081608415}
+  m_Offset: {x: 0.0063443184, y: 0.041334867}
   m_SpriteTilingProperty:
-    border: {x: 0.25, y: 0.25, z: 0.25, w: 0.25}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 2.4, y: 2.2}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.0063467, y: 0.8367832}
+  m_Size: {x: 2.2202692, y: 1.7369418}
   m_EdgeRadius: 0
+--- !u!95 &1872010213536369548
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1042747005972179960}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 6207fa06b73244e4595e7068926c5f8c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

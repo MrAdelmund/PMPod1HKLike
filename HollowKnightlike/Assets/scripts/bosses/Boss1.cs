@@ -4,10 +4,11 @@ using UnityEngine;
 
 public class Boss1 : MonoBehaviour
 {
-    
+    public Animator Animator;
     public GameObject bullet;
     public GameObject player;
     public GameObject bossActive;
+    public Rigidbody2D Rigidbody;
     public float Shotspeed;
     public float cooldown;
     public bool invinvible;
@@ -53,7 +54,7 @@ public class Boss1 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-      
+       
 
         if ( spawned == false && bossActive.GetComponent<BossActive>().bossActive )
         {
@@ -62,7 +63,14 @@ public class Boss1 : MonoBehaviour
         }
         if (touchedgrass)
         {
-            
+            if (Rigidbody.linearVelocity.x < -1)
+            {
+                Animator.SetBool("facingLeft", true);
+            }
+            else
+            {
+                Animator.SetBool("facingLeft", false);
+            }
             {
             timer -= 1 * Time.deltaTime;
                 if (timer <= 0)

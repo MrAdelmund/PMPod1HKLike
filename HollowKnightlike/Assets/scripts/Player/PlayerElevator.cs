@@ -25,6 +25,7 @@ public class PlayerElevator : MonoBehaviour
         gameObject.GetComponent<PlayerHealth>().stopUpdating = true;
         
     }
+    //this is supposed to make a fading away effect but it does not work verry well (maybe just replace with an animation?)
     void Vanishframe()
     {
         transpearency -= 0.1f;
