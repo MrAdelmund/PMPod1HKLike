@@ -4,10 +4,11 @@ using UnityEngine;
 
 public class Boss1 : MonoBehaviour
 {
-    
+    public Animator Animator;
     public GameObject bullet;
     public GameObject player;
     public GameObject bossActive;
+    public Rigidbody2D Rigidbody;
     public float Shotspeed;
     public float cooldown;
     public bool invinvible;
@@ -33,7 +34,21 @@ public class Boss1 : MonoBehaviour
         {
             touchedgrass = true;
         }
+        if (touchedgrass && collision.gameObject.CompareTag("wall"))
+        {
+            gameObject.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(-5 * Random.Range(-1, 2), 0);
+            DoingAttack = 0;
+            if (Rigidbody.linearVelocity.x < -1)
+            {
+                Animator.SetBool("facingLeft", true);
+            }
+            else
+            {
+                Animator.SetBool("facingLeft", false);
+            }
+        }
 
+       
     }
 
     void Attacked ( )
@@ -49,11 +64,12 @@ public class Boss1 : MonoBehaviour
         }
     }
 
+    
 
     // Update is called once per frame
     void Update()
     {
-      
+       
 
         if ( spawned == false && bossActive.GetComponent<BossActive>().bossActive )
         {
@@ -62,7 +78,7 @@ public class Boss1 : MonoBehaviour
         }
         if (touchedgrass)
         {
-            
+           
             {
             timer -= 1 * Time.deltaTime;
                 if (timer <= 0)
@@ -84,6 +100,14 @@ public class Boss1 : MonoBehaviour
                 gameObject.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(jump * Random.Range(-1, 2), 10);
                 DoingAttack = 0;
                 Attacked();
+                if (Rigidbody.linearVelocity.x < -1)
+                {
+                    Animator.SetBool("facingLeft", true);
+                }
+                else
+                {
+                    Animator.SetBool("facingLeft", false);
+                }
             }
             if (DoingAttack == 2f)
             {
@@ -127,6 +151,14 @@ public class Boss1 : MonoBehaviour
                 Destroy(shot, 10);
                 DoingAttack = 0;
                 Attacked();
+                if (Rigidbody.linearVelocity.x < -1)
+                {
+                    Animator.SetBool("facingLeft", true);
+                }
+                else
+                {
+                    Animator.SetBool("facingLeft", false);
+                }
             }
             if (DoingAttack == 4f)
             {
@@ -134,9 +166,18 @@ public class Boss1 : MonoBehaviour
                 gameObject.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(-10 * Random.Range(-1, 2), 0);
                 DoingAttack = 0;
                 Attacked();
+                if (Rigidbody.linearVelocity.x < -1)
+                {
+                    Animator.SetBool("facingLeft", true);
+                }
+                else
+                {
+                    Animator.SetBool("facingLeft", false);
+                }
             }
         }
     }
+    
 
 }
 

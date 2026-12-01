@@ -1,31 +1,37 @@
 fileFormatVersion: 2
-guid: 7c9c481519b79e447bcb16a6ff82378d
+guid: 84cd216a74324de4e8e283340da35999
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5016238757698485279
-    second: Dash Robot Player_0
+      213: -9064356932459536231
+    second: Melee Attack Robot Player_0
   - first:
-      213: -2377948777358177822
-    second: Dash Robot Player_1
+      213: 8978377415405455108
+    second: Melee Attack Robot Player_1
   - first:
-      213: 525007579909163315
-    second: Dash Robot Player_2
+      213: -8047358732939622701
+    second: Melee Attack Robot Player_2
   - first:
-      213: -1866354048362958467
-    second: Dash Robot Player_3
+      213: -4428992677229500453
+    second: Melee Attack Robot Player_3
   - first:
-      213: -8901855451077835572
-    second: Dash Robot Player_4
+      213: -576364920332854031
+    second: Melee Attack Robot Player_4
   - first:
-      213: 866898457547762057
-    second: Dash Robot Player_5
+      213: -7552280234194232142
+    second: Melee Attack Robot Player_5
   - first:
-      213: 8873481550245986772
-    second: Dash Robot Player_6
+      213: 5124221647636683465
+    second: Melee Attack Robot Player_6
   - first:
-      213: 6152578647583285012
-    second: Dash Robot Player_7
+      213: 8057232813237071210
+    second: Melee Attack Robot Player_7
+  - first:
+      213: 3496154031733440702
+    second: Melee Attack Robot Player_8
+  - first:
+      213: -4542095513943695916
+    second: Melee Attack Robot Player_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 5
+  spritePixelsToUnits: 10
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -121,12 +127,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Dash Robot Player_0
+      name: Melee Attack Robot Player_0
       rect:
         serializedVersion: 2
-        x: 16
+        x: 19
         y: 15
-        width: 16
+        width: 18
         height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -136,19 +142,41 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1e3c5d25d6db26ab0800000000000000
-      internalID: -5016238757698485279
+      spriteID: 990666b156fe43280800000000000000
+      internalID: -9064356932459536231
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dash Robot Player_1
+      name: Melee Attack Robot Player_1
       rect:
         serializedVersion: 2
-        x: 65
+        x: 69
         y: 15
-        width: 16
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c1a890ba999c70800000000000000
+      internalID: 8978377415405455108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_2
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 15
+        width: 18
         height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -158,105 +186,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e9cd779f24dffed0800000000000000
-      internalID: -2377948777358177822
+      spriteID: 3d60ffe7ed9025090800000000000000
+      internalID: -8047358732939622701
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dash Robot Player_2
+      name: Melee Attack Robot Player_3
       rect:
         serializedVersion: 2
-        x: 114
-        y: 15
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3398fd0cc93394700800000000000000
-      internalID: 525007579909163315
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash Robot Player_3
-      rect:
-        serializedVersion: 2
-        x: 163
-        y: 15
-        width: 20
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d71b632a1e06916e0800000000000000
-      internalID: -1866354048362958467
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash Robot Player_4
-      rect:
-        serializedVersion: 2
-        x: 217
-        y: 15
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc481ac91a1467480800000000000000
-      internalID: -8901855451077835572
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash Robot Player_5
-      rect:
-        serializedVersion: 2
-        x: 269
-        y: 15
-        width: 16
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 989e77add87d70c00800000000000000
-      internalID: 866898457547762057
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Dash Robot Player_6
-      rect:
-        serializedVersion: 2
-        x: 318
+        x: 169
         y: 15
         width: 19
         height: 16
@@ -268,19 +208,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4d1056bc470f42b70800000000000000
-      internalID: 8873481550245986772
+      spriteID: bd7ede830ae0982c0800000000000000
+      internalID: -4428992677229500453
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Dash Robot Player_7
+      name: Melee Attack Robot Player_4
       rect:
         serializedVersion: 2
-        x: 366
+        x: 219
         y: 15
-        width: 21
+        width: 18
         height: 16
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -290,8 +230,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 41fdad5aea9526550800000000000000
-      internalID: 6152578647583285012
+      spriteID: 1fc509e98275008f0800000000000000
+      internalID: -576364920332854031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_5
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 15
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc16a40429e03790800000000000000
+      internalID: -7552280234194232142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_6
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 15
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca50c17074ec1740800000000000000
+      internalID: 5124221647636683465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_7
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 15
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ded99fd8a01df60800000000000000
+      internalID: 8057232813237071210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_8
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 15
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb085858195d48030800000000000000
+      internalID: 3496154031733440702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Melee Attack Robot Player_9
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 15
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd9d73f13c37f0c0800000000000000
+      internalID: -4542095513943695916
       vertices: []
       indices: 
       edges: []
@@ -310,14 +360,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Dash Robot Player_0: -5016238757698485279
-      Dash Robot Player_1: -2377948777358177822
-      Dash Robot Player_2: 525007579909163315
-      Dash Robot Player_3: -1866354048362958467
-      Dash Robot Player_4: -8901855451077835572
-      Dash Robot Player_5: 866898457547762057
-      Dash Robot Player_6: 8873481550245986772
-      Dash Robot Player_7: 6152578647583285012
+      Melee Attack Robot Player_0: -9064356932459536231
+      Melee Attack Robot Player_1: 8978377415405455108
+      Melee Attack Robot Player_2: -8047358732939622701
+      Melee Attack Robot Player_3: -4428992677229500453
+      Melee Attack Robot Player_4: -576364920332854031
+      Melee Attack Robot Player_5: -7552280234194232142
+      Melee Attack Robot Player_6: 5124221647636683465
+      Melee Attack Robot Player_7: 8057232813237071210
+      Melee Attack Robot Player_8: 3496154031733440702
+      Melee Attack Robot Player_9: -4542095513943695916
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

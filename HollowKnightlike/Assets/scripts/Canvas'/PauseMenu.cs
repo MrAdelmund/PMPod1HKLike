@@ -35,7 +35,8 @@ public class PauseMenu : MonoBehaviour
     }
     public void Settings()
     {
-        SceneManager.LoadScene("Settings");
+        GetComponent<PauseMenu>().enabled = false;
+        GetComponent<SettingsCanvas>().enabled = true;
     }
     public void Restart()
 

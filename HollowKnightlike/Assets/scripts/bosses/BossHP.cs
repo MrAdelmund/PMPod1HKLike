@@ -20,7 +20,7 @@ public class BossHP : MonoBehaviour
     void flash()
     {
         
-        gameObject.GetComponent<SpriteRenderer>().color = new Color(0, 30, 200);
+        gameObject.GetComponent<SpriteRenderer>().color = new Color(150, 200, 255);
         invulnrable = true;
     }
     void unflash()
