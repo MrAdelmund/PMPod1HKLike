@@ -23,4 +23,8 @@ public class LevelsScene : MonoBehaviour
     {
         SceneManager.LoadScene("Level 5");
     }
+    public void LoadBossOne()
+    {
+        SceneManager.LoadScene("boss 1");
+    }
 }
