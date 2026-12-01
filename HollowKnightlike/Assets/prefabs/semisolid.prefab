@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4450813652933303945}
   - component: {fileID: 5601126531498166584}
   - component: {fileID: 2132358930986554379}
+  - component: {fileID: 4053668317327837588}
   m_Layer: 3
   m_Name: semisolid
   m_TagString: Untagged
@@ -153,6 +154,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SemiSolid
   player: {fileID: 0}
+--- !u!114 &4053668317327837588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6435342473227217821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed15219e5a895364598ea31c08e8dbd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Disapear
+  SpriteRenderer: {fileID: 4450813652933303945}
 --- !u!1 &8335597781790447168
 GameObject:
   m_ObjectHideFlags: 0
