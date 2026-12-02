@@ -621,8 +621,17 @@ PrefabInstance:
       propertyPath: SceneNumber
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5863878142819043729, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.685
+      objectReference: {fileID: 0}
+    - target: {fileID: 5863878142819043729, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.576
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2712277389018057950, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2793385527162598117, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
