@@ -5,6 +5,8 @@ using UnityEngine;
 public class Chaserenemyai : MonoBehaviour
 {
 
+    public GameObject Face;
+    public Animator animator;
     public float speed;
     public GameObject player;
     public Rigidbody2D RB;
@@ -33,6 +35,7 @@ public class Chaserenemyai : MonoBehaviour
         {
             Fear();
         }
+        animator = Face.GetComponent<Animator>();
     }
     void Fear()
     {
@@ -85,10 +88,12 @@ public class Chaserenemyai : MonoBehaviour
             if (player.transform.position.x > gameObject.transform.position.x)
             {
                 direction = 1;
+                animator.SetBool("FacingRight", true);
             }
             else if (player.transform.position.x < gameObject.transform.position.x)
             {
                 direction = -1;
+                animator.SetBool("FacingRight", false);
             }
             else
             {

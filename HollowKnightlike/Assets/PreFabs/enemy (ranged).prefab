@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2451411776059685657}
   - component: {fileID: 5204864694480490019}
   - component: {fileID: 3413347201890439817}
+  - component: {fileID: 2175176014841282942}
   m_Layer: 9
   m_Name: Placeholder bullet
   m_TagString: enemy
@@ -84,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: 1167377067854153060, guid: 5651743a5a3cc1a49addd1fd0e17d709, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -169,6 +170,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 183607ea135b6514ba2202e68be16b21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::bullet
+--- !u!95 &2175176014841282942
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371364735883426612}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: cf69c767528ee86428d407b5a32af54f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &5865317268368553771
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,6 +207,7 @@ GameObject:
   - component: {fileID: 8823478993090744399}
   - component: {fileID: 7233068353228414308}
   - component: {fileID: 8478692026917787094}
+  - component: {fileID: 7927926887684794903}
   m_Layer: 9
   m_Name: enemy (ranged)
   m_TagString: enemy
@@ -256,7 +280,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
+  m_Sprite: {fileID: -890648357662777733, guid: 21e3094cdbd6a4549b6be558d1cba520, type: 3}
   m_Color: {r: 1, g: 0.9813726, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -300,17 +324,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.000059366226}
+  m_Offset: {x: 0, y: -0.33514577}
   m_SpriteTilingProperty:
-    border: {x: 0.25, y: 0.25, z: 0.25, w: 0.25}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.25, y: 2.4166667}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1.0103059}
+  m_Size: {x: 1, y: 1.7899681}
   m_EdgeRadius: 0
 --- !u!114 &6287349128986280747
 MonoBehaviour:
@@ -367,6 +391,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 44802ee5069f3364f9e7b8ac3976ad03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StupidEnemyAi
+  animator: {fileID: 0}
   direction: -1
   rb: {fileID: 8823478993090744399}
   speed: 10
@@ -376,7 +401,6 @@ MonoBehaviour:
   bullet: {fileID: 371364735883426612}
   Shotspeed: 3
   cooldown: 5
-  stop: 0
 --- !u!61 &8478692026917787094
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -411,15 +435,37 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.31250918}
   m_SpriteTilingProperty:
-    border: {x: 0.25, y: 0.25, z: 0.25, w: 0.25}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.25, y: 2.4166667}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 1.7427754}
   m_EdgeRadius: 0
+--- !u!95 &7927926887684794903
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5865317268368553771}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3f8948e49aed02f4d8165d5a5d33ab34, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
