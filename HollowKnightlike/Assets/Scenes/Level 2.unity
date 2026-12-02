@@ -676,7 +676,7 @@ PrefabInstance:
       objectReference: {fileID: 868357730}
     - target: {fileID: 4894219370668429001, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
       propertyPath: SceneNumber
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 5863878142819043729, guid: d97353e3fd5199847a5790104d9e163a, type: 3}
       propertyPath: m_LocalPosition.x
