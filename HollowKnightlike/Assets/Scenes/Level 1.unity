@@ -1098,19 +1098,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalScale.x
-      value: -63.50009
+      value: -99.94588
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0000068
+      value: 16.310411
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.25
+      value: 6.088
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -15.5
+      value: -23.1552
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2470,7 +2470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0000501
+      value: 15.894495
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2478,7 +2478,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.5
+      value: 12.9472
       objectReference: {fileID: 0}
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3267,6 +3267,14 @@ PrefabInstance:
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 14.5587
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.7794
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
