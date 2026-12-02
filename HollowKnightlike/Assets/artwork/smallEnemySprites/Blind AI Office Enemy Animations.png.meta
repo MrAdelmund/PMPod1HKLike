@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 50
+  spritePixelsToUnits: 12
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -124,17 +124,25 @@ TextureImporter:
       name: Blind AI Office Enemy Animations_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 8
-        width: 40
-        height: 38
+        x: 26
+        y: 13
+        width: 15
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
-      outline: []
+      outline:
+      - - {x: 16, y: -2}
+        - {x: 16, y: -2}
+        - {x: 16, y: -2}
+        - {x: 16, y: -2}
+      - - {x: -5, y: 17}
+        - {x: -3, y: 17}
+        - {x: -3, y: 17}
+        - {x: -5, y: 17}
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 36300c556cb326ec0800000000000000
       internalID: -3575229431150541981
@@ -146,17 +154,17 @@ TextureImporter:
       name: Blind AI Office Enemy Animations_1
       rect:
         serializedVersion: 2
-        x: 51
-        y: 8
-        width: 40
-        height: 38
+        x: 76
+        y: 12
+        width: 15
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 672df66c4fd2e4af0800000000000000
       internalID: -410339986719649162
@@ -168,17 +176,17 @@ TextureImporter:
       name: Blind AI Office Enemy Animations_2
       rect:
         serializedVersion: 2
-        x: 101
-        y: 8
-        width: 40
-        height: 38
+        x: 126
+        y: 13
+        width: 15
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 421446a8acd0a2100800000000000000
       internalID: 83894706616156452
@@ -190,17 +198,17 @@ TextureImporter:
       name: Blind AI Office Enemy Animations_3
       rect:
         serializedVersion: 2
-        x: 151
-        y: 8
-        width: 40
-        height: 38
+        x: 176
+        y: 12
+        width: 15
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: a728c1576f8e3e230800000000000000
       internalID: 3667030666834117242
@@ -213,16 +221,16 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 209
-        y: 8
-        width: 40
-        height: 38
+        y: 13
+        width: 15
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 87b5e681750d81d60800000000000000
       internalID: 7861262222065818488
@@ -235,16 +243,16 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 259
-        y: 8
-        width: 40
-        height: 38
+        y: 12
+        width: 15
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 3b627cd1046973d10800000000000000
       internalID: 2105316552940660403
@@ -257,16 +265,16 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 309
-        y: 8
-        width: 40
-        height: 38
+        y: 13
+        width: 15
+        height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 97d97576612063d60800000000000000
       internalID: 7869479694122851705
@@ -279,16 +287,16 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 359
-        y: 8
-        width: 40
-        height: 38
+        y: 12
+        width: 15
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
       spriteID: 24b2c8d6aff425f60800000000000000
       internalID: 8021561823298595650
@@ -300,7 +308,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 186f9c58c9618b9418d0889d744ff159
     internalID: 0
     vertices: []
     indices: 
