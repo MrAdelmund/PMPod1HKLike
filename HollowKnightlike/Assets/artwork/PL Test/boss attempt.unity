@@ -1841,13 +1841,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.002
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.007
+      objectReference: {fileID: 0}
+    - target: {fileID: 6676547479332198051, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 3cef2739cd26056469e5d04d149f9865, type: 3}
     - target: {fileID: 7867196105010587950, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_Size.y
-      value: 0.25680837
+      value: 0.24362603
       objectReference: {fileID: 0}
     - target: {fileID: 7867196105010587950, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_Offset.y
-      value: -0.0014478713
+      value: -0.008039046
       objectReference: {fileID: 0}
     - target: {fileID: 7867196105010587950, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
@@ -3386,9 +3398,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e38689c7693d289429456f2745c0f2d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Boss1
+  Animator: {fileID: 0}
   bullet: {fileID: 3391991709095867678}
   player: {fileID: 868357730}
   bossActive: {fileID: 183745818}
+  Rigidbody: {fileID: 0}
   Shotspeed: 0
   cooldown: 1.5
   invinvible: 1
