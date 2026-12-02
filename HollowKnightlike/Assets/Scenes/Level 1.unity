@@ -5376,7 +5376,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7182608132799710322, guid: 0d2428492a53d7c42a69c864bb47486a, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7339003463701239746, guid: 0d2428492a53d7c42a69c864bb47486a, type: 3}
       propertyPath: m_LocalScale.x
@@ -5714,6 +5714,14 @@ PrefabInstance:
     - target: {fileID: 3891238763227698873, guid: c42d9790dd161254094356770f15229d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 4.91451
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135596526413300458, guid: c42d9790dd161254094356770f15229d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.95726
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
