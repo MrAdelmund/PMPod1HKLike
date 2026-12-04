@@ -49,7 +49,7 @@ public class StupidEnemyAi : MonoBehaviour
         if (!stop)
         { 
             float yVel = rb.linearVelocity.y;
-            rb.linearVelocity = new Vector2(speed * 100 * direction * Time.deltaTime, yVel);
+            rb.linearVelocity = new Vector2(speed * 10 * direction * Time.deltaTime, yVel);
         }
         else
         {
