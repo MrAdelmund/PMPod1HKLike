@@ -40,9 +40,10 @@ public class StupidEnemyAi : MonoBehaviour
     
     
     
-    }    
+    }
     // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
+    
     {
         
         stop = gameObject.GetComponent<Enemy>().stunned;

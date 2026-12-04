@@ -1,5 +1,5 @@
 using Unity.VisualScripting;
-using UnityEditor.Experimental.GraphView;
+//using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class Chaserenemyai : MonoBehaviour
@@ -69,7 +69,8 @@ public class Chaserenemyai : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
+   
     {
         stop = gameObject.GetComponent<Enemy>().stunned;
         if (!stop)
